@@ -10,3 +10,4 @@ Pythonを扱うのが初めてなので、説明していきます。　　
 import discord
 client.run('BOTのトークン')
 '''
+こんな感じです。
