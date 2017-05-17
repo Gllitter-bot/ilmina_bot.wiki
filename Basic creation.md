@@ -1,7 +1,7 @@
 # 基本的なBOTの作り方
 
 かなり基本的なBOTの作り方についてです。  
-プログラムの細かい部分にも触れながら説明します。  
+プログラムの内容にも触れながら説明します。  
 
 ## 必要な記述
 
@@ -14,16 +14,23 @@ client = discord.Client()
 client.run('BOTのトークン')
 ```
 これはdiscordというモジュールのインポートとBOTの起動を行っています。  
-インポートはプログラムの途中でも問題ありませんが、client.runについては必ずプログラムの最後に記述してください。  
-BOTのトークンは[Discordの開発者ページ](https://discordapp.com/developers/)から取得することが出来ます。  
+__client.runについては必ずプログラムの最後に記述してください__。  
+BOTのトークンは、[Discordの開発者ページ](https://discordapp.com/developers/)から取得することが出来ます。  
 詳しい方法については後述する、かもしれません。
 ```py
-#BOTのログイン
+# BOTの起動とログイン
 @client.event
 async def on_ready():
 ```
 上記を含めたものが最も基本的なBOTのプログラムになります。
+```py
+# サンプル
+import discord
 
-## よく使う記述  
+@client.event
+async def on_ready():
+    print("ユーザー名:", client.user.name)
+    print("ユーザーID:", client.user.id)
 
-更新予定。
+client.run('BOTのトークン')
+```
