@@ -5,7 +5,7 @@
 
 ## 必要な記述
 
-まずはdiscord上でBOTを動かすのに最低限必要な記述についてです。
+まずは、discord上でBOTを動かすのに最低限必要な記述についてです。
 ```py
 import discord
 
@@ -14,7 +14,7 @@ client = discord.Client()
 client.run('BOTのトークン')
 ```
 これはdiscordというモジュールのインポートとBOTの起動を行っています。  
-__client.runについては必ずプログラムの最後に記述してください__。  
+client.runについては、 __必ずプログラムの最後__ に記述してください。  
 BOTのトークンは、[Discordの開発者ページ](https://discordapp.com/developers/)から取得することが出来ます。  
 詳しい方法については後述する、かもしれません。
 ```py
@@ -26,6 +26,8 @@ async def on_ready():
 ```py
 # サンプル
 import discord
+
+client = discord.Client()
 
 @client.event
 async def on_ready():
