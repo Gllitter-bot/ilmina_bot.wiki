@@ -1,4 +1,6 @@
 * [Home](https://github.com/Gllitter-bot/ilmina_bot/wiki)
+* [Basic creation](https://github.com/Gllitter-bot/ilmina_bot/wiki/Basic-creation)
+* [Commands](https://github.com/Gllitter-bot/ilmina_bot/wiki/Commnands)
 * [Discord開発者ページ](https://discordapp.com/developers/)
 * [discord.py](https://github.com/Rapptz/discord.py)
 * [discord.pyのドキュメント](http://discordpy.readthedocs.io/en/latest/api.html)
