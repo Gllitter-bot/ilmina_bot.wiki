@@ -1,7 +1,7 @@
 # コマンド
 
 discord.pyで定義されている関数とその詳細についてです。  
-A→Z順にまとめます。
+A→Z順に並んでいます。
 
 ## 使用頻度の高い関数
 
@@ -69,4 +69,37 @@ async def on_message(message):
 @client.event
 async def on_ready():
     pass
+```
+
+## その他の関数
+
+全てを挙げることは出来ないので、使いそうな関数を抜粋しました。
+
+### client.wait_for_message(timeout=None, \*, author=None, channel=None, content=None, check=None)
+
+Discordからのリプライを待ちます。
+
+#### timeout
+タイムアウトするまでの時間。
+#### author
+メッセージの送信者。
+#### channel
+メッセージを送信したチャンネル。
+#### content
+メッセージの内容。
+#### check
+これは関数で、引数はmessageだけを取る。  
+この関数が例外となったとき、全体も例外となる(未確認)
+```py
+@client.event
+async def on_message(message):
+    if message.content.startswith('!like'):
+        await client.send_message(message.channel, "何の食べ物が好き？ !foodに続けて入力してください。")
+
+        def check(msg):
+            return msg.content.startswith('!food')
+
+        message = await client.wait_for_message(author=message.author, check=check)
+        name = message.content[len('!food'):].strip()
+        await client.send_message(message.channel, message.author,"は{}が好きです。".format(name))
 ```
