@@ -2,6 +2,7 @@
 * [基本的なBOTの作り方](https://github.com/Gllitter-bot/ilmina_bot/wiki/Basic-creation)
 * [クラス](https://github.com/Gllitter-bot/ilmina_bot/wiki/Classes)
 * [コマンド](https://github.com/Gllitter-bot/ilmina_bot/wiki/Commands)
+* [gitコマンド一覧](https://github.com/Gllitter-bot/ilmina_bot/wiki/Git-commands)
 ---
 * [Discord開発者ページ](https://discordapp.com/developers/)
 * [discord.py](https://github.com/Rapptz/discord.py)
